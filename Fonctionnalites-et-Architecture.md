@@ -50,12 +50,3 @@ Talo OS intègre un système de verrouillage d'écran sécurisé pour les enviro
 * **Protection par code PIN** : Déverrouillage uniquement après saisie du code PIN défini par l'administrateur.
 * **Message personnalisable** : Affiche les coordonnées ou instructions en cas de verrouillage à distance.
 * **Chiffrement local** : Les codes d'accès et jetons de synchronisation sont chiffrés localement dans le trousseau de clés matériel Android (Keystore).
-
----
-
-## ☁️ Écosystème Web Privé Optionnel (`/WEB`)
-
-Pour les utilisateurs disposant d'une infrastructure personnelle :
-* Une passerelle serveur privée (déployable sur Raspberry Pi 5 / YunoHost) permet de centraliser la configuration de plusieurs téléviseurs.
-* Base de données PostgreSQL avec Drizzle ORM.
-* Synchronisation chiffrée de bout en bout de l'agencement du dock et des favoris.
