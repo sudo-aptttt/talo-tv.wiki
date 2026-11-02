@@ -1,67 +1,80 @@
 # ❓ FAQ & Dépannage
 
-Retrouvez ici les réponses aux questions les plus fréquentes ainsi que les solutions aux éventuels problèmes rencontrés.
+Retrouvez ici les réponses aux questions les plus fréquentes et les solutions aux situations courantes sur **Talo TV**.
 
 ---
 
 ## 📋 Questions Générales
 
-### Talo OS est-il payant ou contient-il des abonnements ?
-Non. Talo OS est un projet open-source sous licence **PolyForm Noncommercial 1.0.0**. Il est totalement gratuit pour un usage personnel et ne contient aucun abonnement, aucune publicité et aucun achat intégré.
+### Talo TV fonctionne-t-il sur tous les téléviseurs ?
+Oui. Talo TV est compatible avec :
+* Le **Google TV Streamer 4K**.
+* Les clés et boîtiers **Chromecast avec Google TV** (HD et 4K).
+* Les boîtiers **Nvidia Shield TV**, **Xiaomi Mi Box / TV Stick**, **Nokia Streaming Box**, **Formuler**, etc.
+* Tous les téléviseurs sous **Google TV** ou **Android TV** (Sony, Philips, TCL, Hisense, Xiaomi, etc. à partir d'Android 9 jusqu'à Android 14+).
 
-### Est-ce que Talo OS annule la garantie de mon Google TV Streamer 4K ?
-Absolument pas. Talo OS s'installe comme n'importe quelle application Android TV standard (APK). Il ne modifie pas le micrologiciel (firmware), ne roote pas l'appareil et ne déverrouille pas le bootloader.
+### Est-ce que Talo TV est gratuit et open-source ?
+Oui. Talo TV est un projet open-source sous licence **PolyForm Noncommercial 1.0.0**. Il est totalement gratuit pour un usage personnel et ne contient aucune publicité, aucun abonnement et aucun traceur commercial.
 
-### Vais-je continuer à recevoir les mises à jour logicielles de Google ?
-Oui. Votre Google TV Streamer 4K continuera de recevoir automatiquement et régulièrement toutes les mises à jour système et correctifs de sécurité fournis par Google.
+### Le Google Cast fonctionne-t-il toujours avec le bouclier Talo Shield ?
+**Oui, à 100%.** Contrairement aux VPN classiques qui coupent souvent la diffusion locale, le VPN de Talo Shield intègre une exclusion stricte des modules Google Cast (`com.google.android.apps.mediashell` et services Google Play). Vous pouvez caster des vidéos, de la musique ou votre écran de smartphone vers votre téléviseur sans aucune coupure.
 
-### Puis-je regarder Netflix, Disney+, Prime Video et Canal+ en 4K Dolby Vision ?
-Oui. Talo OS délègue la lecture aux applications officielles certifiées téléchargées sur le Google Play Store. Vos certifications DRM matérielles **Widevine L1** restent intactes.
+### La qualité 4K HDR, Dolby Vision et Dolby Atmos est-elle préservée ?
+**Oui.** Talo TV lance les applications officielles certifiées téléchargées sur le Google Play Store (Netflix, Disney+, Prime Video, OQEE by Free, Canal+, YouTube). Vos clés DRM **Widevine L1** matérielles ne sont pas altérées.
+
+### Vais-je continuer à recevoir les mises à jour logicielles de mon téléviseur ?
+**Oui.** Talo TV ne modifie pas les partitions système et ne nécessite aucun root. Toutes les mises à jour de sécurité et mises à jour logicielles de Google continuent d'arriver normalement.
 
 ---
 
-## 🛠️ Dépannage & Résolution des Problèmes
+## 🛠️ Dépannage & Résolution des Situations
 
-### L'appui sur le bouton Accueil de la télécommande me renvoie sur l'ancien écran Google TV.
-**Cause** : Le service d'accessibilité de Talo OS n'a pas été activé ou a été réinitialisé suite à un redémarrage système.  
+### L'appui sur le bouton Accueil ou Paramètres ouvre l'ancienne interface Google TV.
+**Cause** : Le service d'accessibilité de Talo TV n'a pas été activé ou a été réinitialisé après une mise à jour système.  
 **Solution** :
-1. Allez dans les **Paramètres** de votre TV (roue crantée).
-2. Rendez-vous dans **Système** > **Accessibilité**.
-3. Assurez-vous que **Talo OS Home Interceptor** est bien sur **Activé**.
-4. Appuyez sur le bouton Accueil et choisissez **Talo OS** > **Toujours**.
+1. Dans Talo TV, rendez-vous dans le volet **Paramètres** (icône roue crantée).
+2. Ouvrez la section **Autorisations**.
+3. Cliquez sur **Service d'accessibilité** (ou dans Android : *Paramètres > Système > Accessibilité*).
+4. Activez **Talo TV** et validez la boîte de dialogue.
+5. Appuyez sur la touche Accueil et choisissez **Talo TV** > **Toujours**.
+
+---
+
+### Le bouton « Optimiser » ou « Débloat » ne semble pas supprimer l'application d'origine.
+**Explication** :  
+Sur Android TV, les applications préinstallées par le constructeur ne peuvent pas être désinstallées sans root. Le bouton **Optimiser** de Talo Shield fait ce qu'il y a de plus efficace : il bloque instantanément en tâche de fond tous leurs accès réseau, serveurs de télémétrie et bannières publicitaires. Si vous souhaitez désactiver totalement une application au niveau du système Android, cliquez directement sur l'application dans la liste Shield pour accéder à son écran de désactivation système.
 
 ---
 
 ### Le code Downloader `6790525` ne lance pas le téléchargement.
-**Causes possibles & solutions** :
-1. **Accès réseau** : Vérifiez que votre Google TV Streamer 4K est bien connecté à Internet (Ethernet ou Wi-Fi).
-2. **Autorisations Downloader** : Assurez-vous que Downloader a l'autorisation d'accéder au stockage dans *Paramètres > Applications > Downloader > Autorisations*.
-3. **Lien alternatif direct** : Si vous rencontrez un souci temporaire avec le service de redirection court, entrez directement l'adresse complète dans Downloader :
+**Solutions** :
+1. **Connexion Internet** : Vérifiez que votre téléviseur est bien connecté au Wi-Fi ou au câble Ethernet.
+2. **Autorisation de stockage** : Dans *Paramètres > Applications > Downloader > Autorisations*, vérifiez que Downloader a l'autorisation d'accéder aux fichiers.
+3. **Lien direct de secours** : Dans Downloader, vous pouvez également taper directement l'URL complète :
    ```text
    https://github.com/sudo-aptttt/talo-tv/releases/latest/download/talo-tv.apk
    ```
 
 ---
 
-### Comment mettre à jour Talo OS quand une nouvelle version sort ?
-Il vous suffit d'ouvrir à nouveau l'application **Downloader** et de retaper le code :
+### Comment mettre à jour Talo TV vers une nouvelle version ?
+Il vous suffit d'ouvrir à nouveau l'application **Downloader** et de saisir le code permanent :
 ```text
 6790525
 ```
-Ce code renvoie en permanence vers la dernière version stable publiée (`releases/latest`). Le nouveau paquet écrasera l'ancien tout en conservant vos réglages et dispositions d'applications.
+Ce code pointe en permanence vers la dernière version officielle. Installez simplement la mise à jour par-dessus l'existante : tous vos réglages, profils et favoris sont automatiquement conservés.
 
 ---
 
-### Comment désinstaller Talo OS si je souhaite revenir à l'interface d'origine ?
-1. Allez dans **Paramètres** > **Applications** > **Afficher toutes les applications**.
-2. Sélectionnez **Talo OS**.
+### Comment désinstaller Talo TV si je souhaite revenir à l'interface d'origine ?
+1. Rendez-vous dans **Paramètres** > **Applications** > **Afficher toutes les applications**.
+2. Sélectionnez **Talo TV**.
 3. Cliquez sur **Désinstaller**.  
-Votre Google TV Streamer 4K retrouvera instantanément son interface d'origine sans laisser de traces.
+Votre téléviseur retrouvera immédiatement son écran d'accueil d'origine sans laisser la moindre trace.
 
 ---
 
-## 🐛 Signaler un Problème ou Suggérer une Amélioration
+## 🐛 Signaler un Problème ou Proposer une Amélioration
 
-Si vous constatez un comportement inattendu ou souhaitez proposer une amélioration :
-* Ouvrez un ticket directement sur le [Dépôt GitHub des Issues](https://github.com/sudo-aptttt/talo-tv/issues).
-* Pour les signalements confidentiels de sécurité, utilisez l'onglet officiel [GitHub Private Vulnerability Reporting](https://github.com/sudo-aptttt/talo-tv/security/advisories/new).
+* Pour signaler un comportement inattendu : ouvrez une [Issue GitHub](https://github.com/sudo-aptttt/talo-tv/issues).
+* Pour un rapport de sécurité confidentiel : utilisez le formulaire [GitHub Private Security Advisories](https://github.com/sudo-aptttt/talo-tv/security/advisories/new).

@@ -1,4 +1,4 @@
-### [📺 Talo OS](Home)
+### [📺 Talo TV](Home)
 
 ---
 
@@ -13,8 +13,8 @@
 
 * **Code Downloader** :  
   `6790525`
-* **Plateforme** :  
-  Google TV Streamer 4K
+* **Compatibilité** :  
+  Google TV & Android TV
 * **Dernière Version** :  
   [Releases GitHub](https://github.com/sudo-aptttt/talo-tv/releases/latest)
 
